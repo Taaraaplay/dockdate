@@ -270,6 +270,7 @@ static void DDRefresh(void) {
     UIView *bar = ((UIView *(*)(id, SEL))[controller methodForSelector:sel])(controller, sel);
     if (bar) {
         DDBackground(bar);
+        DDArrange(bar);
         DDStatus(bar);
     }
 }
