@@ -1,0 +1,9 @@
+Package: local.dockdate
+Name: DockDate
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Hien thi thu va ngay thang tren thanh dock CarPlay
+Maintainer: me
+Author: me
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
